@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+       <title>meu blog</title>
+   <style>
+           header{
+               background-color: #183c63;
+               color: #ffffff;
+               text-align: center;
+               max-width: 800px;
+               margin:0 auto;
+           }
+          
+           main {
+               background-color: #ffffff;
+               color: #183c63;
+               text-align: center;
+               max-width: 800px;
+               margin:0 auto;
+           }
+
+
+   </style>
+</head>
+
+
+<body>
+
+
+<header>
+  <h1>meu blog tech</h1>
+<p>vou compartlhar conhecimento sobre tecnoligia e programação</p>
+</header>
+
+
+<h2>meu primeiro post</h2>
+<p>boas vindas ao meu novo blog!
+    aqui vou compartilhar dicas de programação e curiosidades
+    da área da tecnologia.</p>
+
+
+    <p>por: Jorge Gabriel Gura</p>
+    </body>
+    </html>
